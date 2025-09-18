@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Epidemic Sound</title>
+    <style>
+        /* Body ve html'yi full height yapıyoruz ve ortalama için flex kullanıyoruz */
+        html, body {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            display: flex;
+            justify-content: center; /* yatay ortala */
+            align-items: center;    /* dikey ortala */
+        }
+
+        /* Resmi kapsayan div */
+        .Agg {
+            width: 70%;
+            height: 70%;
+            overflow: hidden; /* taşan kısmı gizler */
+        }
+
+        /* Resmi kapsayıcıya göre ölçeklendiriyoruz */
+        .Agg img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* kapsayıcıyı doldurur */
+        }
+
+        h1 {
+            display: flex;
+            justify-content: center;
+            font-family: 'Courier New', Courier, monospace;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="Agg">
+        <h1>Mal Agg</h1>
+        <img src="agg.jfif" alt="Epidemic Sound">
+    </div>
+
+</body>
+</html>
